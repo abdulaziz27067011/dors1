@@ -1,0 +1,48 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+button{
+  padding: 7px 35px;
+  margin: 20px;
+  transition: 0.2s;
+  border: none;
+  border-radius: 15px;
+  color: white;
+}
+
+button:active{
+  transform: scale(0.9s);
+}
+
+.geer{
+  background-color: green;
+}
+
+.red{
+  background-color: red;
+}
+
+.blue{
+  background-color: blue;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
